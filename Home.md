@@ -8,5 +8,6 @@ Feel free to reach out to anyone on this project if you have any questions.
 - Clone this repo.  
 - Read through each README or this wiki to understand the structure of our project.  
 
-
-![frontend arch](https://github.com/CornellDataScience/MathSearch/blob/699b34c0494c98db833cccb9761b6c64bd81d819/front-end/etc/frontend-arch.png)
+## Overview
+<img src="https://user-images.githubusercontent.com/44758321/253794596-bcb8dff2-0e21-474f-9f19-915cda76262c.png" alt="overall pipeline" width="750"/>
+<img src="https://github.com/CornellDataScience/MathSearch/blob/699b34c0494c98db833cccb9761b6c64bd81d819/front-end/etc/frontend-arch.png" alt="frontend arch" width="900"/>
