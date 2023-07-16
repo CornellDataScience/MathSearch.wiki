@@ -24,8 +24,7 @@ We seted up elastic public IP address for our EC2 instances, so its IP address w
 
 1. Gunicorn: host flask, easy to start new ports
 2. Nginx: web serving, connect gunicorn, reverse proxying, caching. But basically, all you need to know is it redirect and make the port `http://127.0.0.1:8000` visiable at `http://ip`, which is the react contents, and `http://127.0.0.1:8000/api` at `http://ip/api`, which is the flask ports.
-
-![frontend-arch](./etc/frontend-arch.png)
+![frontend arch](https://github.com/CornellDataScience/MathSearch/blob/699b34c0494c98db833cccb9761b6c64bd81d819/front-end/etc/frontend-arch.png)
 
 # Frontend Environment:
 
