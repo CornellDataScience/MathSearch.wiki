@@ -1,4 +1,4 @@
-# Welcome to the CMSX wiki!
+# Welcome to the MathSearch wiki!
 
 A next generation search engine for researchers that supports searching with LaTeX math script.  
 Check [slides](https://docs.google.com/presentation/d/1f_w4aNEuF3sj2YNXr5hjxGJsPky_ynl2IP4XFlBkzOQ/edit?usp=sharing) to know more about our project.  
