@@ -48,12 +48,8 @@ To segment an image, run
 
 # SWE
 
-## Frontend Public IP
-### As time: 5/29 3:12PM
-Everytime EC2 instance gets restarted, new IP and new SSH ip is be generated and need to be updated for config and domain redirection.
-
-Public IP: `http://18.206.12.64`  
-SSH: `ec2-18-206-12-64.compute-1.amazonaws.com`
+## Backend Public IP
+SSH: `ec2-44-192-0-110.compute-1.amazonaws.com`
 
 ## Nginx
 location of nginx conf: `/etc/nginx/nginx.conf`  
