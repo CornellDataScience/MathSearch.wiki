@@ -1,3 +1,3 @@
 # Pages
-##### [Frontend](https://github.com/CornellDataScience/MathSearch/wiki/Frontend)
-##### [Backend](https://github.com/CornellDataScience/MathSearch/wiki/Backend)
+- [Frontend](https://github.com/CornellDataScience/MathSearch/wiki/Frontend)
+- [Backend](https://github.com/CornellDataScience/MathSearch/wiki/Backend)
