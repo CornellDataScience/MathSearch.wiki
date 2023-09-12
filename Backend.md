@@ -48,8 +48,12 @@ To segment an image, run
 
 # SWE
 
-## Backend Elastic Public IP
-SSH: `ec2-44-192-0-110.compute-1.amazonaws.com`
+# Backend Public IP
+
+We set up elastic public IP addresses for our EC2 instances, so their IP address will never change.
+
+- Backend Elastic Public IP: `http://ec2-44-192-0-110`
+- Backend SSH: `ec2-44-192-0-110.compute-1.amazonaws.com`
 
 ## Nginx
 location of nginx conf: `/etc/nginx/nginx.conf`  
