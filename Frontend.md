@@ -1,3 +1,6 @@
+## Design choice
+We link the design choices in this [google doc](https://docs.google.com/document/d/1-JDwX8r-_Wbmpub2oOYAJ1Zo2FFGokv6mO88csMtx0k/edit?usp=sharing)
+
 ## Commands 101
 
 1. update react: `npm run build` and `sudo systemctl restart nginx`
