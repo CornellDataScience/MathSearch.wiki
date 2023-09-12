@@ -9,12 +9,11 @@ We link the design choices in this [google doc](https://docs.google.com/document
 
 # Frontend Public IP
 
-### As time: 5/29 3:12PM
+We set up elastic public IP addresses for our EC2 instances, so their IP address will never change.
 
-We seted up elastic public IP address for our EC2 instances, so its IP address will never change.
-
-- Elastic Public IP: `http://3.94.25.91`
-- SSH: `ec2-3-94-25-91.compute-1.amazonaws.com`
+- Frontend Route 53: `http://mathsearch.org/`
+- Frontend Elastic Public IP: `http://3.94.25.91`
+- Frontend SSH: `ec2-3-94-25-91.compute-1.amazonaws.com`
 
 # Architecture
 
