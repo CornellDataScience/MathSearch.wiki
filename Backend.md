@@ -2,7 +2,7 @@
 
 ## Design choice
 
-We link the design choices in the follow this [google doc](https://docs.google.com/document/d/1vf85MGTYNEiqmlLApEDHS9gEdpwMC6Jg1svBZvlxrbo/edit?usp=sharing)
+We link the design choices in this [google doc](https://docs.google.com/document/d/1vf85MGTYNEiqmlLApEDHS9gEdpwMC6Jg1svBZvlxrbo/edit?usp=sharing)
 
 ## Folders
 
