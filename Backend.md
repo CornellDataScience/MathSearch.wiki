@@ -48,7 +48,7 @@ To segment an image, run
 
 # SWE
 
-## Backend Public IP
+## Backend Elastic Public IP
 SSH: `ec2-44-192-0-110.compute-1.amazonaws.com`
 
 ## Nginx
