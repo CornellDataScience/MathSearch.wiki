@@ -1,4 +1,9 @@
 ![ml-pipeline-sp24](https://github.com/user-attachments/assets/74277c28-ba64-4ca2-a8a8-083ac2b7032f)
+## Features
+- Object Detection with YOLOv8 model for accurate detection and cropping of equations from document images: Enhanced efficiency and precision in image processing, ensuring all equations are correctly identified and extracted.
+- Image to LaTeX conversion with integration of MathPix OCR: Streamlined extraction and conversion process, ensuring precise translation of equations into text. 
+- Similarity Calculation using a fuzzy matching approach leveraging Python-Levenshtein: Enhanced text comparison and matching accuracy.
+
 
 ## Important Files
 - [yolov8m.pt](https://github.com/CornellDataScience/MathSearch/blob/main/ml-model/yolov8m.pt): Final weights for fine-tuned YoloV8 model.
